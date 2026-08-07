@@ -1,0 +1,9 @@
+src/config.php
+uploads/videos/*
+uploads/thumbnails/*
+uploads/avatars/*
+uploads/covers/*
+uploads/mail.log
+!uploads/.gitkeep
+.DS_Store
+*.log

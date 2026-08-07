@@ -1,0 +1,1 @@
+<div class="auth-card"><h1>Email verification</h1><p>Verification link sent to your inbox (stub mailer — see <code>uploads/mail.log</code>).</p></div>
